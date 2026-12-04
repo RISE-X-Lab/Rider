@@ -1,0 +1,90 @@
+{
+  "llada": {
+    "repo_id": "GSAI-ML/LLaDA-8B-Instruct",
+    "revision": null,
+    "mask_token_id": 126336,
+    "directory": "LLaDA-8B-Instruct",
+    "native_recipe": {
+      "algorithm": "low_confidence",
+      "steps": "generation_length",
+      "block_length": "generation_length",
+      "temperature": 0,
+      "cfg_scale": 0
+    },
+    "saber_recipe": {
+      "remask_divisor": 2
+    },
+    "source_sha256": {}
+  },
+  "dream": {
+    "repo_id": "Dream-org/Dream-v0-Instruct-7B",
+    "revision": "05334cb9faaf763692dcf9d8737c642be2b2a6ae",
+    "mask_token_id": 151666,
+    "directory": "Dream-v0-Instruct-7B",
+    "source_sha256": {
+      "modeling_dream.py": "3166e789f0d69beb1f4fbdee2317953d1c1c3b9bc21479b109afc5dd059de5b3",
+      "configuration_dream.py": "24d038962ccf16361595494461000ec0c1b043653c7494d7fc835c96f121f0b9",
+      "generation_utils.py": "7f8ad01484898946b3c9c9d5ebc85e5ac726061d0fa7b4a522c4b8110c13a921",
+      "config.json": "11afc7fe7a1881e73dcd70cca6868aaaf8eb89ad45ea5fc6426c3fb82dec9340",
+      "generation_config.json": "e4fa42a31ef22740804534395c7a18f335a3c1f9abd9db83a6941b1c8748b2ee"
+    },
+    "required_transformers": ">=4.46,<4.50",
+    "tested_transformers": "4.49.0",
+    "native_recipe": {
+      "algorithm": "entropy",
+      "steps": "generation_length",
+      "temperature": 0,
+      "alg_temp": 0,
+      "API": "official diffusion_generate",
+      "released_default_note": "release config default origin/512 overridden explicitly for deterministic suite comparisons"
+    },
+    "saber_recipe": {
+      "min_unmask": 2,
+      "remask_divisor": 2,
+      "ranking": "current committed-token probability",
+      "history": "first-ever acceptance",
+      "reference": "Archer/run_backup/src/archer/dream.py; Saber a5433184cd627d9a0e31f26981736eca72802e47"
+    },
+    "rider_recipe": {
+      "cache": "per-layer rotated K/V at absolute INPUT positions",
+      "clock": "raw-row input/argmax observation; MASK target predecessor refresh",
+      "threshold": "strict delta < -tau filters original Dream ranking; no quota replacement"
+    }
+  },
+  "diffucoder": {
+    "repo_id": "apple/DiffuCoder-7B-cpGRPO",
+    "revision": "98bc42bfd871eeec92fd0a8439ab34f75b405204",
+    "mask_token_id": 151666,
+    "directory": "DiffuCoder-7B-cpGRPO",
+    "source_sha256": {
+      "config.json": "838d39a4db40bdc99c47279dc4f9d9dc5c3f8c25d42395ca2298d7431e8f0c09",
+      "generation_config.json": "d14dfd9a720c1b6bf81fb437f2fa4b164d067aca52aa8a99a3761f55ff864e0e",
+      "generation_utils.py": "99318e7261e858be87e0aa5c7cccfbb2912d166c2b4218f0f81a07f922b5cf55",
+      "modeling_dream.py": "3166e789f0d69beb1f4fbdee2317953d1c1c3b9bc21479b109afc5dd059de5b3",
+      "configuration_dream.py": "24d038962ccf16361595494461000ec0c1b043653c7494d7fc835c96f121f0b9"
+    },
+    "required_transformers": ">=4.46,<4.50",
+    "tested_transformers": "4.49.0",
+    "native_recipe": {
+      "algorithm": "entropy",
+      "steps": "generation_length",
+      "temperature": 0,
+      "alg_temp": 0,
+      "API": "official diffusion_generate",
+      "released_default_note": "release config default origin/512 overridden explicitly for deterministic suite comparisons"
+    },
+    "saber_recipe": {
+      "min_unmask": 2,
+      "remask_divisor": 8,
+      "ranking": "current committed-token probability",
+      "history": "first-ever acceptance",
+      "reference": "Archer/run_backup/src/archer/dream.py; Saber a5433184cd627d9a0e31f26981736eca72802e47"
+    },
+    "rider_recipe": {
+      "cache": "per-layer rotated K/V at absolute INPUT positions",
+      "clock": "raw-row input/argmax observation; MASK target predecessor refresh",
+      "threshold": "strict delta < -tau filters original Dream ranking; no quota replacement"
+    },
+    "version_selection": "Archer.pdf pages8,21 explicitly specify cpGRPO"
+  }
+}

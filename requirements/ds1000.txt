@@ -1,0 +1,15 @@
+# Official DS-1000 data science pins and the CPU PyTorch wheel for CPython.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.2.0%2Bcpu-cp310-cp310-linux_x86_64.whl ; python_version == "3.10"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.2.0%2Bcpu-cp311-cp311-linux_x86_64.whl ; python_version == "3.11"
+numpy==1.26.4
+joblib==1.4.2
+pandas==1.5.3
+scipy==1.12.0
+scikit-learn==1.4.0
+matplotlib==3.8.4
+seaborn==0.13.2
+statsmodels==0.14.1
+gensim==4.3.2
+xgboost==2.0.3
+tensorflow-cpu==2.16.1
+PyYAML==6.0.2

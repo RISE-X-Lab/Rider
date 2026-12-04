@@ -1,0 +1,52 @@
+{
+  "livecodebench": {
+    "snapshot": {
+      "file": "livecodebench/test.jsonl",
+      "count": 400,
+      "sha256": "6ae6f79b27ea7274e76b88b53937bb32987f6725885426688948125182afdeba"
+    },
+    "protocol": "archer-lcb400-release-v1-historical-prompt-all-ids-public-private-official-28fef95-v1",
+    "default_options": {
+      "test_timeout": 6
+    },
+    "model_protocols": {
+      "llada": "historical-v1",
+      "dream": "fenced-body-v1",
+      "diffucoder": "fenced-body-v1"
+    }
+  },
+  "gpqa": {
+    "snapshot": {
+      "file": "gpqa/gpqa_main.csv",
+      "count": 448,
+      "sha256": "acdeeac8f622267f2cd727d7d474202ea08dec80f7d3c3593b3ef8644f19b8e3"
+    },
+    "protocol": "zero-shot-chat-cot-boxed-letter-em-fixed-choice-shuffle-seed42-full-ids-v1",
+    "default_options": {
+      "gpqa_subset": "main"
+    }
+  },
+  "ds1000": {
+    "snapshot": {
+      "file": "ds1000/ds1000.jsonl",
+      "count": 1000,
+      "sha256": "26a492838b05f9d030b2f08a5715c6bafecafb601c157da912bf417fd8b0d363"
+    },
+    "protocol": "official-ds1000-b39aab7-completion-postprocess-execution-and-test-string-120s-v1",
+    "default_options": {
+      "test_timeout": 120
+    }
+  },
+  "mbpp": {
+    "snapshot": {
+      "file": "mbpp/mbpp_sanitized.jsonl",
+      "count": 427,
+      "sha256": "502db01bcc1e911d691d5212bd3d9c60ee52bbc2bd29457a520ace424bb2709d"
+    },
+    "protocol": "exact-historical-mbpp-full256-extraction-testlist-no-test-imports-v1",
+    "default_options": {
+      "subset": "full",
+      "test_timeout": 10
+    }
+  }
+}

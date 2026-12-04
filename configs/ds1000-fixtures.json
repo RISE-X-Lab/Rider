@@ -1,0 +1,84 @@
+{
+  "protocol": "ds1000-complete-official-fixture-cache-v1",
+  "environment": {
+    "SEABORN_DATA": "seaborn",
+    "SCIKIT_LEARN_DATA": "sklearn"
+  },
+  "files": {
+    "seaborn/exercise.csv": "d67ff5896d7d262bba3ec0bd7a8db410e56afc96a0436e08dfe53016d5f1e4e6",
+    "seaborn/penguins.csv": "e07636bd8af74260099ea2f8678e2eabbf35def579940cc76f67061ee16c06c1",
+    "seaborn/planets.csv": "a6d10044887e17396974525a366f5fa2e4b34df70f491e64eb9943de0e3d3825",
+    "seaborn/tips.csv": "e54cc4d2ce1bff65d32ca60b3e4b802e06bde1d7e7caf6f796f6bf7370e863b0",
+    "sklearn/cal_housing_py3.pkz": "9978c2d7871796010716280f0511accccad29f3902d052b254953249cea04dd3"
+  },
+  "seaborn_provenance": {
+    "protocol": "ds1000-official-network-fixtures-v1",
+    "files": {
+      "tips.csv": {
+        "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/tips.csv",
+        "revision": "71e2436a092d714350de0fc409ca8a8714e7e78f",
+        "sha256": "e54cc4d2ce1bff65d32ca60b3e4b802e06bde1d7e7caf6f796f6bf7370e863b0",
+        "bytes": 9729
+      },
+      "penguins.csv": {
+        "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/penguins.csv",
+        "revision": "71e2436a092d714350de0fc409ca8a8714e7e78f",
+        "sha256": "e07636bd8af74260099ea2f8678e2eabbf35def579940cc76f67061ee16c06c1",
+        "bytes": 13478
+      },
+      "exercise.csv": {
+        "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/exercise.csv",
+        "revision": "71e2436a092d714350de0fc409ca8a8714e7e78f",
+        "sha256": "d67ff5896d7d262bba3ec0bd7a8db410e56afc96a0436e08dfe53016d5f1e4e6",
+        "bytes": 2735
+      },
+      "planets.csv": {
+        "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/71e2436a092d714350de0fc409ca8a8714e7e78f/planets.csv",
+        "revision": "71e2436a092d714350de0fc409ca8a8714e7e78f",
+        "sha256": "a6d10044887e17396974525a366f5fa2e4b34df70f491e64eb9943de0e3d3825",
+        "bytes": 36263
+      }
+    },
+    "california_cache_available": true
+  },
+  "california_provenance": {
+    "url": "https://lib.stat.cmu.edu/datasets/houses.zip",
+    "sha256": "8b18f0a01cf9c99a65174d18fa582aa31971dfe55a26ad794f3299937c3708d7",
+    "bytes": 536977,
+    "members": [
+      "cadata.txt"
+    ],
+    "authority": "Original source identified by current official scikit-learn _california_housing.py"
+  },
+  "california_raw_data_sha256": "5e407d03adc03eb6aa34360c2976ee534d8309287dd49e3c22688630bddc9271",
+  "california_matrix_sha256": "898f39f9b96274ded9a9f5a3b1b9f1dc032ab86955ac0f86b1c17330ba30cb25",
+  "california_rows": 20640,
+  "california_columns": 9,
+  "statlib_raw_matrix_already_in_sklearn_cache_order": true,
+  "cache_format": "Installed sklearn 1.4.0 _pkl_filepath(cal_housing.pkz) and joblib.compress=6; original numeric observations",
+  "smoke_test_network_disabled": true,
+  "seaborn_shapes": {
+    "tips": [
+      244,
+      7
+    ],
+    "penguins": [
+      344,
+      7
+    ],
+    "exercise": [
+      90,
+      6
+    ],
+    "planets": [
+      1035,
+      6
+    ]
+  },
+  "california_data_shape": [
+    20640,
+    8
+  ],
+  "note": "StatLib original zip, not the Figshare tgz; archive hashes differ. No synthetic observations or test-code substitution.",
+  "relocatable": true
+}
